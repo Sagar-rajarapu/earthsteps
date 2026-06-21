@@ -1,0 +1,98 @@
+# ==============================================================================
+# PERFECT ANTIGRAVITY IGNORE FILE (.antigravityignore)
+# ==============================================================================
+# This file optimizes context window usage, reduces token cost, and enhances
+# agent performance by hiding heavy lockfiles, build artifacts, caches, logs,
+# and sensitive credentials from the Antigravity AI agent.
+# ==============================================================================
+
+# --- Dependency Lockfiles & Packages ---
+# Lockfiles are huge, machine-generated JSON/text files that consume immense
+# context tokens without providing useful logic or code context.
+node_modules/
+package-lock.json
+bun.lockb
+bun.lock
+yarn.lock
+pnpm-lock.yaml
+
+# --- Build & Output Directories ---
+# Ignore compiled code, assets, and production bundles.
+dist/
+dist-ssr/
+build/
+out/
+.output/
+.vinxi/
+.nitro/
+.next/
+.nuxt/
+.svelte-kit/
+.astro/
+.cache/
+.parcel-cache/
+.turbo/
+
+# --- Environment Secrets & Credentials (CRITICAL for security) ---
+# Protect APIs, database passwords, keys, and environment variables from AI exposure.
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.*.local
+*.pem
+*.key
+*.pub
+*.cert
+*.pfx
+*.p12
+.npmrc
+.yarnrc
+
+# --- Database & Storage ---
+# Database dumps, local SQLite files, and binary storage.
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+supabase/.temp/
+
+# --- Cache & Temp Directories ---
+# TypeScript build cache, linters, test caches.
+.eslintcache
+*.tsbuildinfo
+.tanstack/
+.wrangler/
+.dev.vars
+.sass-cache/
+.pytest_cache/
+.nyc_output/
+coverage/
+
+# --- OS & Editor Specific Files ---
+# Junk files from Operating Systems and editors.
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# --- Heavy Archives & Binary Formats ---
+# Prevent the AI from attempting to parse non-text binary files.
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+*.pdf
+*.exe
+*.dmg
+*.iso
